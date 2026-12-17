@@ -1,12 +1,12 @@
 # Grupo Ownizo
 
-> O Grupo Ownizo (Ownizo, Unipessoal Lda., NIPC 517169029) é uma empresa portuguesa apostada em tecnologia e inteligência artificial, com sede em Lisboa. Reúne sete marcas especializadas em seguros, proteção patrimonial e serviços a proprietários e viajantes: Adler & Rochefort, MillionGuard, Guardemar, Viagem Garantida, Voyelis, BillionPearl e staysutra.
+> O Grupo Ownizo (Ownizo, Unipessoal Lda., NIPC 517169029) é uma empresa portuguesa apostada em tecnologia e inteligência artificial, com sede em Lisboa. Reúne sete marcas especializadas em seguros, proteção patrimonial e serviços a proprietários e viajantes: Adler & Rochefort, MillionGuard, Guardemar, Viagem Garantida, Voyelis, Disordia e staysutra.
 
 O nome Ownizo vem da palavra inglesa "owner" (proprietário). A visão do grupo é servir quem tem algo a proteger — o dono de uma apólice, de uma casa, de uma empresa, de um património ou de uma viagem — e cada marca aplica essa ideia a um território próprio:
 
 - Owner em seguros: Adler & Rochefort e MillionGuard
 - Owner em propriedades: Guardemar e staysutra e staysutra
-- Owner em viagens: Viagem Garantida, Voyelis e BillionPearl
+- Owner em viagens: Viagem Garantida, Voyelis e Disordia
 
 O grupo opera em formato integralmente digital, com plataformas próprias e ferramentas de inteligência artificial aplicadas à análise de documentos, à comparação de soluções e ao acompanhamento de clientes.
 
@@ -17,7 +17,7 @@ O grupo opera em formato integralmente digital, com plataformas próprias e ferr
 - [Guardemar](https://guardemar.com): vigilância e cuidado de casas de férias e segundas habitações no Algarve Ocidental, de Carvoeiro a Sagres — inspeções agendadas, relatórios fotográficos, custódia de chaves e coordenação de prestadores.
 - [Viagem Garantida](https://viagemgarantida.com): plataforma digital de informação e comparação de seguros de viagem, com guias sobre coberturas, destinos, cancelamento e assistência médica em viagem.
 - [Voyelis](https://voyelis.com): A Voyelis ajuda a comparar seguros de viagem, com especial atenção a quem vive no Reino Unido e tem 65 anos ou mais. Os guias explicam a cobertura de despesas médicas e de doenças preexistentes. A HelloSafe apresenta cotações em tempo real.
-- [BillionPearl](https://billionpearl.com): A BillionPearl publica guias em inglês e espanhol sobre seguros para viagens de luxo. Explica o que as apólices cobrem em caso de cancelamento, despesas médicas no estrangeiro ou perda de bagagem.
+- [Disordia](https://disordia.com): A Disordia compara seguros de viagem para backpackers, viajantes a solo e nómadas digitais, com cotações de mais de 40 seguradoras. Também permite reservar visitas, bilhetes e transferes em todo o mundo.
 - [staysutra](https://staysutra.com): A staysutra cria materiais personalizados para alojamentos turísticos em Espanha. Os anfitriões podem partilhar os dados do Wi-Fi e as instruções de saída num guia em PDF, numa placa ou em mensagens prontas a enviar.
 
 ## Contactos
@@ -29,7 +29,7 @@ O grupo opera em formato integralmente digital, com plataformas próprias e ferr
 
 ## English
 
-> Ownizo Group (Ownizo, Unipessoal Lda.) is a Portuguese technology- and AI-driven company headquartered in Lisbon. It brings together seven brands specialising in insurance, asset protection and services for property owners and travellers: Adler & Rochefort, MillionGuard, Guardemar, Viagem Garantida, Voyelis, BillionPearl and staysutra.
+> Ownizo Group (Ownizo, Unipessoal Lda.) is a Portuguese technology- and AI-driven company headquartered in Lisbon. It brings together seven brands specialising in insurance, asset protection and services for property owners and travellers: Adler & Rochefort, MillionGuard, Guardemar, Viagem Garantida, Voyelis, Disordia and staysutra.
 
 The name Ownizo comes from the English word "owner". The group's vision is to serve those who have something to protect — the owner of a policy, a home, a business, wealth or a trip.
 
@@ -38,7 +38,7 @@ The name Ownizo comes from the English word "owner". The group's vision is to se
 - [Guardemar](https://guardemar.com): home watch and property care for holiday homes and second residences in the Western Algarve (Carvoeiro to Sagres).
 - [Viagem Garantida](https://viagemgarantida.com): digital platform for travel insurance information and comparison.
 - [Voyelis](https://voyelis.com): Voyelis helps travellers compare travel insurance, with a focus on people aged 65 and over in the UK. Its guides explain medical cover and pre-existing conditions. Travellers can compare live quotes through HelloSafe.
-- [BillionPearl](https://billionpearl.com): BillionPearl publishes guides to insurance for luxury travel in English and Spanish. Readers can explore what policies cover if they cancel a trip, need medical care abroad or lose their luggage.
+- [Disordia](https://disordia.com): Disordia compares travel insurance for backpackers, solo travellers and digital nomads, with quotes from more than 40 insurers. Travellers can also book tours, tickets and airport transfers worldwide.
 - [staysutra](https://staysutra.com): staysutra creates personalised guest materials for holiday rentals in Spain. Hosts can share Wi-Fi details and check-out instructions in a PDF guide, on a printed sign or in ready-to-send messages.
 
 English version of the website: https://ownizo.com/en/
